@@ -4,98 +4,85 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>کالاف مارکت</title>
+<title>کالاف مارکت | COD MARKET</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#090d18;color:white;font-family:Tahoma}
-header{text-align:center;background:#151d30;padding:25px;border-bottom:3px solid #ed304c}
-header h1{color:#ff405c;font-size:30px}
-nav{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;padding:15px}
-nav a{background:#202c42;padding:12px;border-radius:9px;color:white;text-decoration:none}
-.hero{text-align:center;padding:55px 15px;background:linear-gradient(130deg,#45102a,#142d55)}
-.hero h2{color:#ff526b;font-size:28px}
-p{line-height:2;color:#cbd5e5}
-section{padding:25px 15px;max-width:900px;margin:auto}
-.title{color:#ff526b;border-right:4px solid;padding-right:10px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px}
-.card{background:#172238;border:1px solid #30415e;border-radius:15px;padding:20px}
-.card h3{color:#ff637a}
-button{background:#e52d45;color:white;border:0;padding:12px;border-radius:9px;width:100%;font-size:15px}
-footer{text-align:center;background:#151d30;padding:25px}
+body{margin:0;background:#080d19;color:#fff;font-family:tahoma}
+header{text-align:center;padding:45px 15px;background:linear-gradient(135deg,#102b50,#50152e)}
+header h1{font-size:36px;color:#ff405c}
+header p{color:#ddd}
+nav{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;background:#121d30;padding:15px;position:sticky;top:0}
+nav a{background:#263957;color:white;text-decoration:none;padding:12px;border-radius:10px}
+section{max-width:950px;margin:auto;padding:25px 15px;text-align:center}
+h2{color:#ff405c}
+.card{background:#17243a;border:1px solid #304463;border-radius:16px;padding:25px;margin:15px 0}
+.card p{line-height:2;color:#d4dbea}
+button{background:#ed304c;color:white;border:0;border-radius:10px;padding:13px 22px;font-size:15px}
+.hero{padding:45px 15px}
+.hero h2{font-size:28px}
+.tag{color:#ffc857}
+footer{text-align:center;padding:25px;background:#121d30;color:#aaa}
 </style>
 </head>
 <body>
 
 <header>
 <h1>🎮 کالاف مارکت</h1>
-<p>دنیای حرفه‌ای کالاف دیوتی موبایل</p>
+<p>به دنیای هیجان کالاف دیوتی موبایل خوش آمدید</p>
+<p class="tag">🔥 COD MARKET | TROX YT</p>
 </header>
 
 <nav>
 <a href="#home">خانه</a>
-<a href="#cp">خرید CP</a>
+<a href="#cp">بخش CP</a>
 <a href="#news">اخبار</a>
 <a href="#videos">ویدیوها</a>
-<a href="#contact">تماس با ما</a>
+<a href="#contact">ارتباط</a>
 </nav>
 
-<div class="hero" id="home">
-<h2>به کالاف مارکت خوش آمدید</h2>
-<p>مرجع اخبار، آموزش و معرفی بسته‌های CP</p>
-<a href="#cp" style="color:white">مشاهده بسته‌ها ↓</a>
+<section id="home" class="hero">
+<h2>به میدان نبرد خوش آمدی! 🔥</h2>
+<div class="card">
+<h3>سایت رسمی کالاف مارکت</h3>
+<p>اخبار، ویدیوها و مطالب جذاب کالاف دیوتی موبایل در یک جا.</p>
 </div>
+</section>
 
 <section id="cp">
-<h2 class="title">🪙 بسته‌های CP</h2>
-<div class="grid">
+<h2>💎 بخش CP</h2>
 <div class="card">
-<h3>بسته CP کوچک</h3>
-<p>معرفی بسته و قیمت</p>
-<button onclick="alert('اطلاعات خرید به‌زودی اضافه می‌شود')">مشاهده جزئیات</button>
+<h3>اطلاعات خرید و فروش CP</h3>
+<p>این بخش فعلاً نمایشی است و سفارش یا پرداخت واقعی انجام نمی‌دهد.</p>
+<button onclick="alert('به‌زودی فعال می‌شود!')">به‌زودی</button>
 </div>
-<div class="card">
-<h3>بسته CP متوسط</h3>
-<p>معرفی بسته و قیمت</p>
-<button onclick="alert('اطلاعات خرید به‌زودی اضافه می‌شود')">مشاهده جزئیات</button>
-</div>
-<div class="card">
-<h3>بسته CP بزرگ</h3>
-<p>معرفی بسته و قیمت</p>
-<button onclick="alert('اطلاعات خرید به‌زودی اضافه می‌شود')">مشاهده جزئیات</button>
-</div>
-</div>
-<p>خرید واقعی فقط از مسیرهای مجاز و امن انجام می‌شود. این بخش فعلاً نمایشی است.</p>
 </section>
 
 <section id="news">
-<h2 class="title">📰 اخبار کالاف</h2>
+<h2>📰 اخبار کالاف</h2>
 <div class="card">
-<h3>جدیدترین اخبار بازی</h3>
-<p>اخبار و رویدادهای جدید کالاف دیوتی موبایل به‌زودی اینجا قرار می‌گیرند.</p>
+<h3>آخرین اخبار بازی</h3>
+<p>خبرهای آپدیت‌ها و اتفاقات جدید بازی به‌زودی اینجا قرار می‌گیرند.</p>
 </div>
 </section>
 
 <section id="videos">
-<h2 class="title">🎬 ویدیوهای TROX yt</h2>
+<h2>🎬 ویدیوهای TROX YT</h2>
 <div class="card">
-<h3>گیم‌پلی و آموزش</h3>
-<p>به‌زودی کلیپ‌ها و آموزش‌های جذاب منتشر می‌شوند.</p>
+<h3>TROX YT</h3>
+<p>کلیپ‌ها و ادیت‌های جذاب کالاف دیوتی موبایل.</p>
 </div>
 </section>
 
 <section id="contact">
-<h2 class="title">📞 تماس با ما</h2>
+<h2>📞 ارتباط با ما</h2>
 <div class="card">
-<p>ارتباط با کالاف مارکت</p>
 <p>اطلاعات تماس به‌زودی اضافه می‌شود.</p>
 </div>
 </section>
 
 <footer>
-<p>© کالاف مارکت | تمام حقوق محفوظ است</p>
-<p>ساخته شده برای گیمرها ❤️</p>
+کالاف مارکت © 2026
 </footer>
 
 </body>
 </html>
-
