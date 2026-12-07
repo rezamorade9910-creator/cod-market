@@ -11,7 +11,7 @@ body{margin:0;background:#080d19;color:#fff;font-family:tahoma}
 header{text-align:center;padding:45px 15px;background:linear-gradient(135deg,#102b50,#50152e)}
 header h1{font-size:36px;color:#ff405c}
 header p{color:#ddd}
-nav{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;background:#121d30;padding:15px;position:sticky;top:0}
+nav{display:flex;justify-content:center;flewrap:wrap;gap:10px;background:#121d30;padding:15px;position:sticky;top:0}
 nav a{background:#263957;color:white;text-decoration:none;padding:12px;border-radius:10px}
 section{max-width:950px;margin:auto;padding:25px 15px;text-align:center}
 h2{color:#ff405c}
@@ -57,13 +57,19 @@ footer{text-align:center;padding:25px;background:#121d30;color:#aaa}
 </div>
 </section>
 
-<section id="news">
+<<section id="news">
 <h2>📰 اخبار کالاف</h2>
+
 <div class="card">
-<h3>آخرین اخبار بازی</h3>
-<p>خبرهای آپدیت‌ها و اتفاقات جدید بازی به‌زودی اینجا قرار می‌گیرند.</p>
+<h3>🔥 عنوان خبر اول</h3>
+<p>متن خبر اول را اینجا بنویس.</p>
+<p class="tag">📅 تاریخ انتشار</p>
 </div>
+
+
+<div class="card"><h3>عنوان خبر دوم</h3><p>متن خبر دوم</p><p class="tag">تاریخ انتشار</p></div>
 </section>
+
 
 <section id="videos">
 <h2>🎬 ویدیوهای TROX YT</h2>
